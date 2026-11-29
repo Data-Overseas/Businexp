@@ -1,6 +1,7 @@
-# Businexp — Business Experience
+# **Businexp**: Business Experience
 
-Plataforma de simulação empresarial gamificada para o ensino de gestão.
+> Plataforma de simulação empresarial gamificada para o ensino de gestão
+> - **[businexp.onrender.com](https://businexp.onrender.com/)**
 
 Este repositório contém a plataforma funcional, sua documentação de produto e os
 motores auditáveis dos modos **Turma** e **Mundo Livre**. A versão atual é a **RC5**, uma
